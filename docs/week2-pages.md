@@ -1,67 +1,66 @@
 # BlogCraft – Application Pages Documentation
 
-## 1. Home Page
+## 1. Home Page (Post List)
 
-The Home Page is the main page of the BlogCraft website. It allows visitors to explore and read available blog posts.
+The Home Page is the main page of the BlogCraft application. It displays all published blog posts. Users can search for blogs and explore different posts. Each post contains an image, title, author's name and a short description. Users can click the Read More button to view the complete blog.
 
 ### Main Features
-- Navigation menu to access different sections.
-- Search bar to find specific blog posts.
-- Display recently published blog posts.
-- Show blog images and titles.
-- Display the author's name.
-- Provide a short summary of each post.
-- Read More option to open the full article.
+- Navigation bar to access different pages.
+- Search bar to find blog posts.
+- Display published blog posts.
+- Show post images and titles.
+- Display author name and short description.
+- Read More button to open the full post.
 
 ## 2. Post Detail Page
 
-The Post Detail Page displays the complete article when a user selects a blog post from the Home Page.
+The Post Detail Page displays the complete information about a selected blog post. When users click the Read More button on the Home Page, they can view the full blog content. This page also displays the author's details and published date.
 
 ### Main Features
-- Display the complete blog title.
+- Display the blog title.
 - Show the featured image.
-- Provide author information.
-- Display the published date.
-- Show the full article content.
-- Include a button to return to the Home Page.
+- Display author details.
+- Show the published date.
+- Display the complete blog content.
+- Back to Home button to return to the Home Page.
 
-## 3. Editor Page
+## 3. Editor Page (Write)
 
-The Editor Page helps users create new blog posts and modify their existing content.
+The Editor Page allows users to create new blog posts and edit existing posts. Users can enter a title and write their blog content using the content editor. They can also add images and format their content. After completing the blog, users can save it as a draft or publish it.
 
 ### Main Features
-- Enter a suitable title for the blog.
-- Write and edit the article.
-- Use formatting tools to organize the content.
-- Add images to the post.
-- Preview the blog before publishing.
-- Save unfinished articles as drafts.
-- Publish the completed blog post.
+- Title field to enter the blog title.
+- Content editor to write blog content.
+- Formatting toolbar to style the text.
+- Image option to add pictures.
+- Preview option to view the blog before publishing.
+- Save Draft button to save unfinished posts.
+- Publish button to make the blog available to readers.
 
 ## 4. My Posts Page
 
-The My Posts Page allows logged-in users to view and manage the blog posts they have created.
+The My Posts Page displays all blog posts created by the logged-in user. Users can manage their published and draft posts from this page. They can edit existing posts, delete unwanted posts and view their published blogs.
 
 ### Main Features
-- Display all personal blog posts.
-- Separate published posts and drafts.
-- Edit existing blog content.
-- Delete unwanted posts.
-- View individual blog posts.
+- Display all published posts.
+- Display saved draft posts.
+- Edit option to modify blog posts.
+- Delete option to remove unwanted posts.
+- View option to read the selected post.
 
 ## 5. Login / Register Page
 
-The Login and Register Page provides account access to users. New visitors can create an account, and existing users can log in.
+The Login and Register Page allows users to create an account and access the BlogCraft application. New users can register by providing their personal details. Existing users can log in using their email and password.
 
-### Registration Features
-- Enter the user's name.
-- Provide a valid email address.
-- Create a password.
-- Confirm the password.
-- Register a new account.
+### Register
+- Name field to enter the user's name.
+- Email field to enter the email address.
+- Password field to create a password.
+- Confirm Password field to verify the password.
+- Register button to create a new account.
 
-### Login Features
-- Enter the registered email address.
-- Enter the account password.
-- Login to the application.
-- Use the Forgot Password option when required.
+### Login
+- Email field to enter the registered email.
+- Password field to enter the account password.
+- Login button to access the account.
+- Forgot Password option to recover the password.
